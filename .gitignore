@@ -1,0 +1,4 @@
+.DS_Store
+ai-product-evaluator-workspace/
+__pycache__/
+*.log

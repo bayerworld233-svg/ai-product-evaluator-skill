@@ -1,0 +1,23 @@
+{
+  "skill_name": "ai-product-evaluator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Evaluate this AI feature idea: Smart invitations for group dinners. The app predicts who's likely to attend based on past behavior, suggests optimal group sizes, and auto-suggests backup invitees if key people decline. Target market is social event planning apps for friend groups of 6-15 people.",
+      "expected_output": "A structured 10-section product launch review that leverages social coordination domain expertise, rates AI value as 'Enhancing', identifies specific failure modes around social dynamics, and proposes concrete metrics like attendance prediction accuracy.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I want to build an AI feature that auto-generates earnings call summaries for financial analysts and flags potential inconsistencies between what management says on the call and what's in their SEC filings. Early-stage fintech startup, team of 5 engineers.",
+      "expected_output": "A structured 10-section product launch review that addresses high-stakes failure modes (financial misinformation), rates AI value as 'Critical' for cross-document analysis, proposes strict accuracy thresholds, includes human-in-the-loop review requirements, and scopes a realistic V1 for a small team.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "AI-powered code review assistant that automatically reviews pull requests, suggests improvements for code quality, catches potential bugs, and learns from team-specific coding patterns over time. For mid-size engineering teams (20-50 devs).",
+      "expected_output": "A structured 10-section product launch review that honestly assesses the competitive landscape (GitHub Copilot, CodeRabbit, etc.), rates AI value appropriately given existing alternatives, identifies false positive fatigue as a key risk, and proposes developer-trust-focused metrics.",
+      "files": []
+    }
+  ]
+}
